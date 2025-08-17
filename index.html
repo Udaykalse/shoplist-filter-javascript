@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Product Filter | ShopEase</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="wrapper">
+      <h1 class="logo">Uday's<span>ShopEase</span></h1>
+      <div id="search-container">
+        <div class="search-box">
+          <input type="search" id="search-input" placeholder="Search products..." />
+          <button id="search">
+            <i class="fas fa-search"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="wrapper">
+      <div id="filter-section">
+        <div id="buttons">
+          <button class="button-value active" onclick="filterProduct('all')">
+            <i class="fas fa-border-all"></i> All
+          </button>
+          <button class="button-value" onclick="filterProduct('Topwear')">
+            <i class="fas fa-tshirt"></i> Topwear
+          </button>
+          <button class="button-value" onclick="filterProduct('Bottomwear')">
+            <i class="fas fa-vest"></i> Bottomwear
+          </button>
+          <button class="button-value" onclick="filterProduct('Jacket')">
+            <i class="fas fa-jacket"></i> Jackets
+          </button>
+          <button class="button-value" onclick="filterProduct('Watch')">
+            <i class="fas fa-clock"></i> Watches
+          </button>
+        </div>
+      </div>
+
+      <div id="products"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2025 ShopEase. All rights reserved.</p>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
